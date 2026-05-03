@@ -1,0 +1,18 @@
+{
+  "name": "canva-to-pdf",
+  "version": "1.0.0",
+  "description": "Capture Canva presentations as PNG screenshots and compile them into a downloadable PDF",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "pdf-lib": "^1.17.1",
+    "puppeteer": "^22.0.0",
+    "sharp": "^0.33.2",
+    "ws": "^8.16.0",
+    "uuid": "^9.0.0"
+  }
+}
