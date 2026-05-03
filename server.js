@@ -7,7 +7,7 @@ const { v4: uuidv4 } = require('uuid');
 const { captureAllSlides } = require('./capturer');
 const { buildPdf } = require('./pdfBuilder');
 
-const PORT = 3000;
+const PORT = process.env.PORT || 4000;
 const OUTPUT_DIR = path.join(__dirname, 'output');
 
 // Ensure output directory exists

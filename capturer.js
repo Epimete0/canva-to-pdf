@@ -15,6 +15,7 @@ const INITIAL_LOAD_MS = 6000; // Wait for initial page load
 async function launchBrowser() {
   const browser = await puppeteer.launch({
     headless: 'new',
+    executablePath: process.env.PUPPETEER_EXECUTABLE_PATH || undefined,
     args: [
       '--no-sandbox',
       '--disable-setuid-sandbox',

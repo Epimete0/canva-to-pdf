@@ -1,0 +1,9 @@
+services:
+  canva-to-pdf:
+    build: .
+    container_name: canva-to-pdf
+    ports:
+      - "4000:4000"
+    environment:
+      - PORT=4000
+    restart: unless-stopped
